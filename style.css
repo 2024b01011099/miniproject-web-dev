@@ -1,0 +1,504 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* Header */
+header {
+  background: #004aad;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 16px;
+}
+
+nav a:hover, nav a.active {
+  text-decoration: underline;
+}
+
+/* Home Section */
+.home {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(to right, #000000, #1a1a1a);
+
+  color: white;
+}
+
+.home .btn {
+  display: inline-block;
+  background: white;
+  color: #004aad;
+  padding: 10px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+/* Club Section */
+.club-section {
+  padding: 50px;
+  text-align: center;
+}
+
+.club-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.club-card {
+  background: white;
+  width: 280px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+}
+
+.club-card img {
+  width: 100%;
+  height: 150px;
+  border-radius: 10px;
+}
+
+/* Event Section */
+.event-section {
+  text-align: center;
+  padding: 50px;
+}
+
+.event-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.event-card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  width: 250px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Form Section */
+.form-section {
+  padding: 50px;
+  text-align: center;
+}
+
+form {
+  background: white;
+  display: inline-block;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  width: 350px;
+}
+
+input, select, textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  background: #004aad;
+  color: white;
+  padding: 10px;
+  width: 100%;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+button:hover {
+  background: #003b8e;
+}
+
+/* About Section */
+.about-section {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+/* Footer */
+footer {
+  background: #004aad;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 30px;
+}
+/* ===== Global Styles ===== */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: #f8f8f8;
+  color: #333;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #222;
+  color: white;
+  padding: 15px 40px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #ffcc00;
+}
+
+nav a.active {
+  color: #ffcc00;
+  border-bottom: 2px solid #ffcc00;
+}
+
+/* ===== Club Detail Section ===== */
+.club-detail {
+  text-align: center;
+  padding: 40px;
+  background: white;
+  margin: 40px auto;
+  max-width: 900px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.club-detail h2 {
+  font-size: 32px;
+  color: #222;
+}
+
+.club-detail img {
+  width: 80%;
+  max-width: 600px;
+  border-radius: 10px;
+  margin: 25px 0;
+}
+
+.club-detail p {
+  font-size: 17px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.club-detail h3 {
+  color: #444;
+  margin-bottom: 10px;
+}
+
+.club-detail ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0 auto 30px;
+  max-width: 400px;
+  text-align: left;
+}
+
+.club-detail li {
+  background: #f3f3f3;
+  margin: 8px 0;
+  padding: 10px 15px;
+  border-radius: 6px;
+}
+
+.join-btn {
+  display: inline-block;
+  background: #ffcc00;
+  color: black;
+  padding: 10px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+.join-btn:hover {
+  background: #e0b200;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #222;
+  color: white;
+}
+ /* back to club */
+.back-btn {
+  display: inline-block;
+  background: #ffc107;   /* yellow */
+  color: black;
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.2s;
+  margin: 20px 0 0 30px; /* top-left spacing */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.back-btn:hover {
+  background: #e0a800;   /* darker yellow on hover */
+  transform: translateY(-2px);
+}
+.join-btn-container {
+  text-align: center;      /* centers the button horizontally */
+  margin-top: 20px;
+}
+
+.join-btn {
+  background: #ffc107;     /* yellow button */
+  color: black;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.join-btn:hover {
+  background: #e0a800;
+  transform: translateY(-2px);
+}
+/* sports.html */
+/* Back Button */
+.back-btn {
+  display: inline-block;
+  background: #ffc107;
+  color: black;
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 20px 0 0 30px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  transition: background 0.3s, transform 0.2s;
+}
+
+.back-btn:hover {
+  background: #e0a800;
+  transform: translateY(-2px);
+}
+
+/* Gallery Section */
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.gallery img {
+  width: 250px;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* Join Button Centered */
+.join-btn-container {
+  text-align: center;
+  margin-top: 25px;
+}
+
+.join-btn {
+  background: #ffc107;
+  color: black;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.join-btn:hover {
+  background: #e0a800;
+  transform: translateY(-2px);
+}
+/* ===== Global Link and Button Color Change ===== */
+
+/* All links */
+a {
+  color: #8000ff; /* Purple */
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover,
+a.active {
+  color: #a64dff; /* Lighter purple on hover */
+  text-decoration: underline;
+}
+
+/* All Buttons (including join, back, submit, etc.) */
+button,
+.join-btn,
+.back-btn {
+  background: #8000ff; /* Purple background */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover,
+.join-btn:hover,
+.back-btn:hover {
+  background: #a64dff; /* Lighter purple */
+  transform: translateY(-2px);
+}
+/* ===== Global Purple Theme ===== */
+
+/* General Links */
+a {
+  color: #8000ff; /* Purple */
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover,
+a.active {
+  color: #a64dff; /* Light purple on hover */
+  text-decoration: underline;
+}
+
+/* Buttons (Join, Back, Form Buttons, etc.) */
+button,
+.join-btn,
+.back-btn {
+  background: #8000ff; /* Purple */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover,
+.join-btn:hover,
+.back-btn:hover {
+  background: #a64dff; /* Lighter purple */
+  transform: translateY(-2px);
+}
+
+/* ===== Header & Footer (Optional for Full Theme) ===== */
+header,
+footer {
+  background: #4b0082; /* Deep purple */
+}
+
+/* ===== Home Section ===== */
+.home {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(to right, #1a001f, #3a0066); /* Dark purple gradient */
+  color: white;
+}
+
+/* Home Section Links */
+.home a {
+  color: #d1b3ff; /* Light purple for home section links */
+}
+
+.home a:hover {
+  color: #ffffff; /* White on hover */
+}
+
+/* Home Section Button */
+.home .btn {
+  background: #8000ff;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.home .btn:hover {
+  background: #a64dff;
+  transform: translateY(-2px);
+}
+.greeting {
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  margin-top: 20px;
+  color: #6a0dad;
+  animation: fadeIn 2s ease-in-out;
+}
+
+/* Animation effect */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+/* 🌗 Toggle button styling */
+#theme-toggle {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: white;
+  transition: transform 0.3s;
+  margin-left: 15px;
+}
+
+#theme-toggle:hover {
+  transform: scale(1.2);
+}
+
+/* 🌞 Default Light Mode */
+body {
+  background-color: #f9f9f9;
+  color: #333;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+}
